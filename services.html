@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services - PetCare Clinic</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .multi-image-text {
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        padding: 40px 10%;
+      }
+
+      .image-text-block {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        flex-wrap: wrap;
+      }
+
+      .image-text-block .image-container img {
+        width: 300px;
+        border-radius: 12px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      }
+
+      .image-text-block .text-container {
+        flex: 1;
+      }
+
+      .image-text-block .text-container h3 {
+        margin-top: 0;
+        color: #2a7a4b;
+      }
+
+      @media (max-width: 768px) {
+        .image-text-block {
+          flex-direction: column;
+          text-align: center;
+        }
+        .image-text-block .image-container img {
+          width: 100%;
+          max-width: 300px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>PetCare Clinic</h1>
+      <nav>
+        <a href="index.html">HOME</a>
+        <a href="services.html">SERVICES</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="online.html">ONLINE DOC</a>
+        <a href="contact.html">CONTACT US</a>
+      </nav>
+    </header>
+
+    <section class="multi-image-text">
+      <h2>PETCARE CAMP ACTIVITIES</h2>
+
+      <div class="image-text-block">
+        <div class="image-container">
+          <img src="IMAGES/pets/vac.jpg" alt="Vaccination" />
+        </div>
+        <div class="text-container">
+          <h3>Vaccination</h3>
+          <p>
+            We provide free vaccination for diseases such as rabies, parvovirus,
+            distemper, Newcastle disease, foot-and-mouth disease, and tick-borne
+            infections. This service supports farmers and pet owners by reducing
+            treatment costs while promoting healthier animals and safer
+            households.
+          </p>
+        </div>
+      </div>
+      <div class="image-text-block">
+        <div class="image-container">
+          <img src="IMAGES/pets/wash.jpg" alt="Grooming" />
+        </div>
+        <div class="text-container">
+          <h3>Grooming</h3>
+          <p>
+            Our grooming services help keep pets clean, comfortable, and
+            healthy. We provide bathing, brushing, nail trimming, ear cleaning,
+            and coat care to improve hygiene and prevent skin infections and
+            parasites. Regular grooming enhances your pet’s appearance and
+            supports overall health and wellbeing.
+          </p>
+        </div>
+      </div>
+      <div class="image-text-block">
+        <div class="image-container">
+          <img src="IMAGES/pets/surgery.jpg" alt="surgery" />
+        </div>
+        <div class="text-container">
+          <h3>Reproductive Control Services</h3>
+          <p>
+            We offer safe and professional reproductive control services,
+            including spaying and neutering, to help manage animal populations
+            and improve long-term health. These procedures can reduce aggressive
+            behavior, prevent unwanted breeding, and lower the risk of certain
+            diseases, helping pets live healthier lives.
+          </p>
+        </div>
+      </div>
+      <div class="image-text-block">
+        <div class="image-container">
+          <img src="IMAGES/pets/post.jpg" alt="Animal Safety Camp" />
+        </div>
+        <div class="text-container">
+          <h3>Animal Handling Safety Camp</h3>
+          <p>
+            Our Animal Handling Safety Camp educates farmers, pet owners, and
+            community members on how to safely interact with and manage animals.
+            Participants learn proper handling techniques, recognize signs of
+            stress or illness, and prevent injuries and disease transmission.
+            The camp promotes safer homes, healthier animals, and improved
+            confidence when caring for pets and livestock.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>PetCare Clinic &copy 2026</p>
+    </footer>
+  </body>
+</html>

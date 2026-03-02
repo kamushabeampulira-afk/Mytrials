@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetCare Clinic</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>PetCare Clinic</h1>
+      <nav>
+        <a href="index.html">HOME</a>
+        <a href="services.html">SERVICES</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="online.html">ONLINE DOC</a>
+        <a href="contact.html">CONTACT US</a>
+      </nav>
+    </header>
+
+    <section class="forms-container">
+      <div class="form-doc">
+        <h2>Emergency Online Vet Services</h2>
+        <form>
+          <div class="form-child">
+            <label for="fullname">Owner's Name</label>
+            <input id="fullname" type="text" required />
+          </div>
+
+          <div class="form-child">
+            <label for="address">Address</label>
+            <input id="address" type="text" required />
+          </div>
+
+          <div class="form-child">
+            <label for="phone">Phone Number</label>
+            <input id="phone" type="tel" required />
+          </div>
+
+          <div class="form-child">
+            <label for="pettype">Pet Type</label>
+            <input id="pettype" type="text" required />
+          </div>
+
+          <div class="form-child">
+            <label for="petage">Pet Age</label>
+            <input id="petage" type="number" required />
+          </div>
+
+          <div class="form-child">
+            <label for="issue">Pet Issue</label>
+            <input id="issue" type="text" required />
+          </div>
+
+          <div class="form-child">
+            <label for="media">Upload Video or Picture</label>
+            <input id="media" type="file" />
+          </div>
+
+          <button type="submit">Submit Emergency Case</button>
+        </form>
+      </div>
+      <div class="form-doc">
+        <h2>Job Application form</h2>
+        <form>
+          <div class="form-child">
+            <label for="jobname">Full Name</label>
+            <input id="jobname" type="text" required />
+          </div>
+
+          <div class="form-child">
+            <label for="jobemail">Email</label>
+            <input id="jobemail" type="email" required />
+          </div>
+
+          <div class="form-child">
+            <label for="jobphone">Phone Number</label>
+            <input id="jobphone" type="tel" required />
+          </div>
+
+          <div class="form-child">
+            <label for="role">Position Applying For</label>
+            <input id="role" type="text" placeholder="Vet Assistant /Admin," />
+          </div>
+
+          <div class="form-child">
+            <label for="experience">Relevant Experience</label>
+            <textarea
+              id="experience"
+              rows="4"
+              placeholder="Describe any skills or past experience"
+            ></textarea>
+          </div>
+
+          <div class="form-child">
+            <label for="resume">Upload CV / Document</label>
+            <input id="resume" type="file" required />
+          </div>
+
+          <button type="submit">submit</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>PetCare Clinic &copy 2026</p>
+    </footer>
+  </body>
+</html>
